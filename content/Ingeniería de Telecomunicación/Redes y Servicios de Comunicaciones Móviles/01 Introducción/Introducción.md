@@ -73,3 +73,15 @@ La quinta generación (5G) comenzó a estandarizarse a finales de los años 2010
 El aumento del *throughput* se consigue mediante la combinación de mayores anchos de banda, mejoras en la eficiencia espectral y técnicas avanzadas de transmisión. No depende únicamente de disponer de más espectro.
 
 La reducción de la latencia tampoco depende exclusivamente de la interfaz radio. Intervienen el procesamiento de la red, el transporte y la distancia al servidor. Por ello, el *edge computing*, que acerca los recursos de computación al usuario, es imprescindible en el caso de aplicaciones sensibles al retardo.
+
+## Conceptos generales
+
+La infraestructura de una red móvil se puede dividir en cuatro partes principales:
+
+- **Red de acceso:** formada por las estaciones base que proporcionan la conexión radio con los dispositivos móviles. Según la generación, encontramos BTS (2G), Node B (3G), eNodeB (4G) y gNodeB (5G).    
+- **Red de transporte:** conecta las estaciones base con la red troncal y permite transportar el tráfico entre los distintos elementos de la red. Se utilizan tecnologías como fibra óptica, Ethernet, radioenlaces y satélite, además de tecnologías de transporte tradicionales como SDH y PDH. Actualmente, la fibra óptica es la opción predominante en muchas redes móviles. El *backhaul* es el tramo de transporte que conecta la red de acceso con la red troncal o con los nodos de agregación que dan acceso a ella. Por tanto, **el *backhaul* forma parte de la red de transporte, pero no es lo mismo que la red troncal**.
+- **Red troncal (*Core Network*):** es la parte central de la red móvil, encargada de gestionar las conexiones, la movilidad, la autenticación y la conectividad con otras redes. En 4G se utiliza el EPC (_Evolved Packet Core_) y en 5G, el 5GC (_5G Core_). Incluye funciones de red y pasarelas que gestionan o encaminan el tráfico. Los *routers* y *switches* que interconectan estos elementos pertenecen a la infraestructura de transporte, aunque estén físicamente en el mismo emplazamiento.
+- **Servidores finales:** proporcionan los servicios y contenidos a los que acceden los usuarios, como páginas web, plataformas de vídeo, aplicaciones o servicios en la nube. Pueden estar en Internet, en centros de datos del operador o en ubicaciones próximas al usuario.
+
+El **esquema general** de la red es el siguiente: Terminal móvil (UE) → Red de acceso (RAN) → Red de transporte (*backhaul*) → Red troncal → Redes externas y servidores finales.
+
