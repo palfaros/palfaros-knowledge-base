@@ -53,7 +53,7 @@ La cuarta generación (4G) comenzó a estandarizarse durante los años 2000. La 
 
 - **Tecnología de acceso**: OFDMA en el enlace descendente y SC-FDMA en el ascendente en LTE convencional.
 - **Objetivo principal**: proporcionar conectividad de banda ancha mediante una arquitectura basada en paquetes IP.
-- **Ancho de banda**: hasta 20 MHz por portadora LTE convencional, ampliable mediante agregación de portadoras en LTE-Advanced.
+- **Ancho de banda**: hasta 20 MHz por portadora LTE convencional, ampliable mediante agregación de portadoras en LTE-Advanced (Release 10).
 
 El cambio más importante respecto a las generaciones anteriores es que LTE no incorpora un servicio de voz por conmutación de circuitos en su arquitectura básica, es decir, desaparece lo que se conoce como servicios finales. La red proporciona conectividad IP y la voz puede ofrecerse mediante **VoLTE**, utilizando IMS (IP Multimedia Subsystem) y SIP para gestionar las sesiones.
 
@@ -63,7 +63,7 @@ La arquitectura IP ofrece mayor flexibilidad para desplegar distintos servicios 
 
 ### 5G: NR
 
-La quinta generación (5G) comenzó a estandarizarse a finales de los años 2010 y su despliegue comercial se inició en torno a 2019, con una expansión importante durante los años 2020.
+La quinta generación (5G) comenzó a estandarizarse a finales de las década de 2010 (Release 15) y su despliegue comercial se inició en torno a 2019, con una expansión importante durante los años 2020.
 
 - **Tecnología de acceso**: NR (New Radio), basada en principios OFDM similares a los de LTE, pero con mayor flexibilidad de configuración.
 - **Objetivos**: aumentar la capacidad y las velocidades, reducir la latencia en determinadas condiciones y admitir servicios con requisitos muy diversos.
