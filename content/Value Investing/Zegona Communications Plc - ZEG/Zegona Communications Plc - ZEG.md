@@ -1575,6 +1575,49 @@ Los resultados presentados muestran que se mantiene la estabilización de ingres
 
 En conjunto, los resultados confirman la continuidad de la estabilización del negocio y de las tendencias positivas observadas en los últimos trimestres. La nueva estructura financiera, tras la [[#Refinanciación de deuda V|refinanciación completada en junio]], permitirá además aprovechar una reducción significativa del coste de la deuda.
 
+### Asignación de capital y dividendo FY27
+
+https://data.fca.org.uk/artefacts/NSM/RNS/1f82a786-40f9-433f-8ad6-6d05dfe28585.html
+#### Valoración actualizada
+
+|                                          |          |          |          |          |
+| ---------------------------------------- | -------- | -------- | -------- | -------- |
+| **Negocio principal (core business)**    |          |          |          |          |
+| **EV/EBITDAaL**                          | **4**    | **5**    | **6**    | **7**    |
+| **EBITDAaL 27**                          | **1375** | **1375** | **1375** | **1375** |
+| **EV**                                   | **5500** | **6875** | **8250** | **9625** |
+| **Covenant financiero (3,1xEBITDAaL)**   | **4263** | **4263** | **4263** | **4263** |
+| Deuda                                    | 3734     | 3734     | 3734     | 3734     |
+| Caja (-)                                 | 534      | 534      | 534      | 534      |
+| Pago Dividendo                           | 200      | 200      | 200      | 200      |
+| Recompra de acciones                     | 200      | 200      | 200      | 200      |
+| **Deuda neta**                           | **3600** | **3600** | **3600** | **3600** |
+| **Equity core business**                 | **1900** | **3275** | **4650** | **6025** |
+| **FibreCo Telefónica**                   |          |          |          |          |
+| EV                                       | 1250     | 1250     | 1250     | 1250     |
+| Deuda (leverage recap)                   | 0        | 0        | 0        | 0        |
+| Equity                                   | 1250     | 1250     | 1250     | 1250     |
+| Participación Vodafone España            | 5%       | 5%       | 5%       | 5%       |
+| **Equity participación Vodafone España** | **63**   | **63**   | **63**   | **63**   |
+| **FibreCo MásOrange**                    |          |          |          |          |
+| Equity                                   | 3640     | 3640     | 3640     | 3640     |
+| Participación Vodafone España            | 18%      | 18%      | 18%      | 18%      |
+| Equity participación Vodafone España     | 637      | 637      | 637      | 637      |
+| **Equity Total (SOTP)**                  | **2600** | **3975** | **5350** | **6725** |
+| Número de acciones inicial               | 226      | 226      | 226      | 226      |
+| Cotización actual (GBP)                  | 18       | 18       | 18       | 18       |
+| Recompra de acciones (-)                 | 9        | 9        | 9        | 9        |
+| **Número de acciones final**             | **216**  | **216**  | **216**  | **216**  |
+| Precio por acción (EUR)                  | 12,01    | 18,37    | 24,72    | 31,08    |
+| Dividendo (EUR)                          | 0,92     | 0,92     | 0,92     | 0,92     |
+| Precio por acción final (EUR)            | 12,94    | 19,29    | 25,65    | 32,00    |
+| **EUR/GBP**                              | **1,19** | **1,19** | **1,19** | **1,19** |
+| Precio por acción final (GBP)            | 10,87    | 16,21    | 21,55    | 26,89    |
+| **Precio por acción final (GBX)**            | **1087**     | **1621**     | **2155**     | **2689**     |
+| **Precio actual**                            | **595**      | **595**      | **595**      | **595**      |
+| **Rentabilidad**                             | **83%**      | **172%**     | **262%**     | **352%**     |
+
+
 ## Referencias
 
 - [Tesis Raging Bull Investments](https://ragingbullinvestments.substack.com/p/an-old-school-leveraged-buyout)
