@@ -1577,7 +1577,8 @@ En conjunto, los resultados confirman la continuidad de la estabilización del n
 
 ### Asignación de capital y dividendo FY27
 
-https://data.fca.org.uk/artefacts/NSM/RNS/1f82a786-40f9-433f-8ad6-6d05dfe28585.html
+El [24 de septiembre de 2026](https://data.fca.org.uk/artefacts/NSM/RNS/1f82a786-40f9-433f-8ad6-6d05dfe28585.html) Zegona anunció sus planes de *capital allocation* para FY 27.
+
 #### Valoración actualizada
 
 #####  EV/EBITDAaL
