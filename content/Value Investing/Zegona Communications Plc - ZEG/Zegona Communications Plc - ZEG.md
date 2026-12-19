@@ -1580,6 +1580,8 @@ En conjunto, los resultados confirman la continuidad de la estabilización del n
 https://data.fca.org.uk/artefacts/NSM/RNS/1f82a786-40f9-433f-8ad6-6d05dfe28585.html
 #### Valoración actualizada
 
+#####  EV/EBITDAaL
+
 |                                          |          |          |          |          |
 | ---------------------------------------- | -------- | -------- | -------- | -------- |
 | **Negocio principal (core business)**    |          |          |          |          |
@@ -1613,9 +1615,10 @@ https://data.fca.org.uk/artefacts/NSM/RNS/1f82a786-40f9-433f-8ad6-6d05dfe28585.h
 | Precio por acción final (EUR)            | 12,94    | 19,29    | 25,65    | 32,00    |
 | **EUR/GBP**                              | **1,19** | **1,19** | **1,19** | **1,19** |
 | Precio por acción final (GBP)            | 10,87    | 16,21    | 21,55    | 26,89    |
-| **Precio por acción final (GBX)**            | **1087**     | **1621**     | **2155**     | **2689**     |
-| **Precio actual**                            | **595**      | **595**      | **595**      | **595**      |
-| **Rentabilidad**                             | **83%**      | **172%**     | **262%**     | **352%**     |
+| **Precio por acción final (GBX)**        | **1087** | **1621** | **2155** | **2689** |
+| **Precio actual**                        | **595**  | **595**  | **595**  | **595**  |
+| **Rentabilidad**                         | **83%**  | **172%** | **262%** | **352%** |
+
 
 
 ## Referencias
