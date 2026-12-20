@@ -1579,6 +1579,8 @@ En conjunto, los resultados confirman la continuidad de la estabilización del n
 
 El [24 de septiembre de 2026](https://data.fca.org.uk/artefacts/NSM/RNS/1f82a786-40f9-433f-8ad6-6d05dfe28585.html), Zegona anunció un nuevo marco de *capital allocation* o asignación de capital, estableciendo las prioridades de inversión en el negocio, gestión del endeudamiento y remuneración al accionista. Como primera aplicación de este marco, la compañía anunció un **retorno de 400 millones de euros a los accionistas**, dividido entre un dividendo ordinario y un nuevo programa de recompra de acciones.
 
+![[ZEG_FY_27_Capital_Allocation_Summary.png]]
+
 El nuevo marco establece las siguientes prioridades:
 
 - **Inversión en el negocio:** la inversión en Vodafone España continúa siendo la primera prioridad, con el objetivo de impulsar el crecimiento de los ingresos y la generación de caja. La compañía seguirá destinando recursos a sus clientes, innovación de productos, calidad de red y eficiencia operativa.
