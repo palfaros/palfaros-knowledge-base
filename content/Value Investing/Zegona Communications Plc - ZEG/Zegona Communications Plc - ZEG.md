@@ -1591,6 +1591,10 @@ El nuevo marco establece las siguientes prioridades:
 
 ![[ZEG_FY_27_Capital_Ordinary_Dividend.png]]
 
+![[ZEG_FY_27_Capital_Share_Buyback_I.png]]
+
+![[ZEG_FY_27_Capital_Share_Buyback_II.png]]
+
 En aplicación de este nuevo marco, Zegona anunció un retorno inicial de **400 millones de euros**, distribuido entre los siguientes conceptos:
 
 - **200 millones de euros** destinados al pago de un **dividendo ordinario (*ordinary dividend*)** correspondiente al ejercicio fiscal terminado el 31 de marzo de 2027 (FY27).
