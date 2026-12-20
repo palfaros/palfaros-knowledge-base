@@ -1589,6 +1589,8 @@ El nuevo marco establece las siguientes prioridades:
 - **Estructura financiera:** Zegona establece un objetivo de apalancamiento de entre **2,25x y 2,75x deuda neta/EBITDAaL**, con la intención de mantenerse en el entorno de la parte inferior de ese rango a corto plazo.
 - **Retorno de capital a los accionistas:** la compañía pretende distribuir progresivamente la totalidad del *free cash flow* generado, mediante un dividendo ordinario creciente y programas de recompra de acciones. Asimismo, contempla la posibilidad de realizar dividendos extraordinarios cuando lo considere oportuno.
 
+![[ZEG_FY_27_Capital_Ordinary_Dividend.png]]
+
 En aplicación de este nuevo marco, Zegona anunció un retorno inicial de **400 millones de euros**, distribuido entre los siguientes conceptos:
 
 - **200 millones de euros** destinados al pago de un **dividendo ordinario (*ordinary dividend*)** correspondiente al ejercicio fiscal terminado el 31 de marzo de 2027 (FY27).
