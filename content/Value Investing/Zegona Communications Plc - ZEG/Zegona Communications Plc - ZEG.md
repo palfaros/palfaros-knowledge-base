@@ -1581,6 +1581,8 @@ El [24 de septiembre de 2026](https://data.fca.org.uk/artefacts/NSM/RNS/1f82a786
 
 ![[ZEG_FY_27_Capital_Allocation_Summary.png]]
 
+![[ZEG_FY_27_Capital_Allocation_Framework.png]]
+
 El nuevo marco establece las siguientes prioridades:
 
 - **Inversión en el negocio:** la inversión en Vodafone España continúa siendo la primera prioridad, con el objetivo de impulsar el crecimiento de los ingresos y la generación de caja. La compañía seguirá destinando recursos a sus clientes, innovación de productos, calidad de red y eficiencia operativa.
