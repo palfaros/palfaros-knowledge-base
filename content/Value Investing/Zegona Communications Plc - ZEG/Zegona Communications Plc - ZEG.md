@@ -1646,6 +1646,11 @@ En aplicación de este nuevo marco, Zegona anunció un retorno inicial de **400 
 		35. [11 de noviembre de 2026](https://data.fca.org.uk/artefacts/NSM/RNS/fc052acd-426b-4371-9033-bc438ca4b287.html): 50.000 acciones a un precio medio de 1751.06 peniques (GBX).
 		36. [12 de noviembre de 2026](https://data.fca.org.uk/artefacts/NSM/RNS/fc052acd-426b-4371-9033-bc438ca4b287.html): 50.000 acciones a un precio medio de 1752.90 peniques (GBX).
 		37. [13 de noviembre de 2026](https://data.fca.org.uk/artefacts/NSM/RNS/fc052acd-426b-4371-9033-bc438ca4b287.html): 40.000 acciones a un precio medio de 1727.24 peniques (GBX).
+		38. [16 de noviembre de 2026](https://data.fca.org.uk/artefacts/NSM/RNS/5fcc82b5-f70e-47b6-91db-8a9a4bdd4de9.html): 50.000 acciones a un precio medio de 1733.90 peniques (GBX).
+		39. [17 de noviembre de 2026](https://data.fca.org.uk/artefacts/NSM/RNS/5fcc82b5-f70e-47b6-91db-8a9a4bdd4de9.html): 50.000 acciones a un precio medio de 1780.70 peniques (GBX).
+		40. [18 de noviembre de 2026](https://data.fca.org.uk/artefacts/NSM/RNS/5fcc82b5-f70e-47b6-91db-8a9a4bdd4de9.html): 50.000 acciones a un precio medio de 1726.63 peniques (GBX).
+		41. [19 de noviembre de 2026](https://data.fca.org.uk/artefacts/NSM/RNS/5fcc82b5-f70e-47b6-91db-8a9a4bdd4de9.html): 50.000 acciones a un precio medio de 1718.19 peniques (GBX).
+		42. [20 de noviembre de 2026](https://data.fca.org.uk/artefacts/NSM/RNS/5fcc82b5-f70e-47b6-91db-8a9a4bdd4de9.html): 50.000 acciones a un precio medio de 1699.60 peniques (GBX).
 
 #### Valoración actualizada
 
