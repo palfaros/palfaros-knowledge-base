@@ -1577,7 +1577,20 @@ En conjunto, los resultados confirman la continuidad de la estabilización del n
 
 ### Asignación de capital y dividendo FY27
 
-El [24 de septiembre de 2026](https://data.fca.org.uk/artefacts/NSM/RNS/1f82a786-40f9-433f-8ad6-6d05dfe28585.html) Zegona anunció sus planes de *capital allocation* para FY 27.
+El [24 de septiembre de 2026](https://data.fca.org.uk/artefacts/NSM/RNS/1f82a786-40f9-433f-8ad6-6d05dfe28585.html), Zegona anunció un nuevo marco de *capital allocation* o asignación de capital, estableciendo las prioridades de inversión en el negocio, gestión del endeudamiento y remuneración al accionista. Como primera aplicación de este marco, la compañía anunció un **retorno de 400 millones de euros a los accionistas**, dividido entre un dividendo ordinario y un nuevo programa de recompra de acciones.
+
+El nuevo marco establece las siguientes prioridades:
+
+- **Inversión en el negocio:** la inversión en Vodafone España continúa siendo la primera prioridad, con el objetivo de impulsar el crecimiento de los ingresos y la generación de caja. La compañía seguirá destinando recursos a sus clientes, innovación de productos, calidad de red y eficiencia operativa.
+- **Estructura financiera:** Zegona establece un objetivo de apalancamiento de entre **2,25x y 2,75x deuda neta/EBITDAaL**, con la intención de mantenerse en el entorno de la parte inferior de ese rango a corto plazo.
+- **Retorno de capital a los accionistas:** la compañía pretende distribuir progresivamente la totalidad del *free cash flow* generado, mediante un dividendo ordinario creciente y programas de recompra de acciones. Asimismo, contempla la posibilidad de realizar dividendos extraordinarios cuando lo considere oportuno.
+
+En aplicación de este nuevo marco, Zegona anunció un retorno inicial de **400 millones de euros**, distribuido entre los siguientes conceptos:
+
+- **200 millones de euros** destinados al pago de un **dividendo ordinario (*ordinary dividend*)** correspondiente al ejercicio fiscal terminado el 31 de marzo de 2027 (FY27).
+- **200 millones de euros** destinados a un nuevo **programa de recompra de acciones (*share buyback*)**, que se inicia con el anuncio y se financiará mediante el flujo de caja libre de Zegona.
+
+A continuación, se analizan en detalle los dos componentes de este retorno de capital.
 
 #### Valoración actualizada
 
