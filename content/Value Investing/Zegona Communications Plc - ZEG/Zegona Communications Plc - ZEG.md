@@ -1607,7 +1607,8 @@ En aplicación de este nuevo marco, Zegona anunció un retorno inicial de **400 
 	3. El programa contempla la recompra de un máximo de **33.894.569 acciones ordinarias**, que serán **canceladas para reducir el capital social** de la compañía.
 	4. Las compras se realizarán en la Bolsa de Londres a través de Canaccord Genuity Limited, que actuará de forma independiente y sin intervención de Zegona en las decisiones individuales de compra.
 	5. El programa finalizará cuando se alcance el importe máximo de 200 millones de euros o el límite de acciones establecido, o cuando expire la autorización de recompra concedida en la AGM de 2026. No obstante, si los accionistas renuevan dicha autorización en la AGM de 2027, el programa podrá continuar hasta que expire la autorización renovada en la AGM de 2028.
-	6. El programa de recompra se ha desarrollado en las siguientes fechas:
+	6. Tomando como referencia una cotización de **17,98 GBP por acción** a 24 de septiembre de 2026 y un tipo de cambio de **1,19 EUR/GBP**, los 200 millones de euros destinados al programa equivaldrían aproximadamente a **9,35 millones de acciones**.
+	7. El programa de recompra se ha desarrollado en las siguientes fechas:
 		1. [24 de septiembre de 2026](https://data.fca.org.uk/artefacts/NSM/RNS/0a597202-c64f-4e8c-81e5-81c18d20b029.html): 124.000 acciones a un precio medio de 1716.98 peniques (GBX).
 		2. [25 de septiembre de 2026](https://data.fca.org.uk/artefacts/NSM/RNS/0a597202-c64f-4e8c-81e5-81c18d20b029.html): 50.000 acciones a un precio medio de 1739.86 peniques (GBX).
 
