@@ -1611,6 +1611,11 @@ En aplicación de este nuevo marco, Zegona anunció un retorno inicial de **400 
 	7. El programa de recompra se ha desarrollado en las siguientes fechas:
 		1. [24 de septiembre de 2026](https://data.fca.org.uk/artefacts/NSM/RNS/0a597202-c64f-4e8c-81e5-81c18d20b029.html): 124.000 acciones a un precio medio de 1716.98 peniques (GBX).
 		2. [25 de septiembre de 2026](https://data.fca.org.uk/artefacts/NSM/RNS/0a597202-c64f-4e8c-81e5-81c18d20b029.html): 50.000 acciones a un precio medio de 1739.86 peniques (GBX).
+		3. [28 de septiembre de 2026](https://data.fca.org.uk/artefacts/NSM/RNS/1d1a9ed2-f35c-4825-ab7b-b92ad400ad1f.html): 75.000 acciones a un precio medio de 1755.53 peniques (GBX).
+		4. [29 de septiembre de 2026](https://data.fca.org.uk/artefacts/NSM/RNS/1d1a9ed2-f35c-4825-ab7b-b92ad400ad1f.html): 75.000 acciones a un precio medio de 1708.22 peniques (GBX).
+		5. [30 de septiembre de 2026](https://data.fca.org.uk/artefacts/NSM/RNS/1d1a9ed2-f35c-4825-ab7b-b92ad400ad1f.html): 75.000 acciones a un precio medio de 1764.27 peniques (GBX).
+		6. [1 de octubre de 2026](https://data.fca.org.uk/artefacts/NSM/RNS/1d1a9ed2-f35c-4825-ab7b-b92ad400ad1f.html): 75.000 acciones a un precio medio de 1733.97 peniques (GBX).
+		7. [2 de octubre de 2026](https://data.fca.org.uk/artefacts/NSM/RNS/1d1a9ed2-f35c-4825-ab7b-b92ad400ad1f.html): 68.000 acciones a un precio medio de 1761.26 peniques (GBX).
 
 #### Valoración actualizada
 
