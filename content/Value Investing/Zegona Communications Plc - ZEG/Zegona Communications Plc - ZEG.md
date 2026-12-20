@@ -1437,7 +1437,7 @@ El documento también incluye los principales indicadores de rendimiento (KPIs) 
 Los resultados presentados muestran la estabilización de ingresos, aunque con algún deterioro puntual respecto al trimestre anterior (Q2 26):
 - Líneas de fibra y móvil: Ligero crecimiento. Todavía no se tienen en cuenta las líneas que recibirán de Finetwork, al no haber finalizado el proceso de adquisición.
 - Ventas (*Revenues*): Crecimiento de un 3%, alcanzando los 923 millones de euros.
-- [[EBITDAaL]]: Caída de un 10% (313 millones de euros en Q3 26 frente a 349 millones de euros). Según [Álvaro Gómez de Olea (Meridion)](https://x.com/alvarogomezolea/status/2027677156118024493?s=20), esto obedece a factores estacionales y a costes extraordinarios derivados de la creación y venta de las *FibreCo*. Estos últimos serían costes puntuales (*one-off costs*), reflejados en este trimestre pero que desaparecerán en los trimestres futuros.
+- [[EBITDAaL]]: Caída de un 10% (313 millones de euros en Q3 26 frente a 349 millones de euros en Q2 26). Según [Álvaro Gómez de Olea (Meridion)](https://x.com/alvarogomezolea/status/2027677156118024493?s=20), esto obedece a factores estacionales y a costes extraordinarios derivados de la creación y venta de las *FibreCo*. Estos últimos serían costes puntuales (*one-off costs*), reflejados en este trimestre pero que desaparecerán en los trimestres futuros.
 - Deuda neta: Situada en 3.300 millones de euros. La deuda total era de unos 3.900 millones de euros pero, a 31 de diciembre de 2025, Zegona contaba con 647 millones de euros en caja.
 
 Por otro lado, la compañía ofrece un *guidance* de los resultados del año fiscal 2026, FY 26, que se obtendrán al final de Q4 26:
