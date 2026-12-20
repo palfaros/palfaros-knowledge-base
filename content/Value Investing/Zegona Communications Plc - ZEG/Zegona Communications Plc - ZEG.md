@@ -1598,10 +1598,15 @@ El nuevo marco establece las siguientes prioridades:
 En aplicación de este nuevo marco, Zegona anunció un retorno inicial de **400 millones de euros**, distribuido entre los siguientes conceptos:
 
 - **200 millones de euros** destinados al pago de un **dividendo ordinario (*ordinary dividend*)** correspondiente al ejercicio fiscal terminado el 31 de marzo de 2027 (FY27).
-	1. Se financiará con el flujo de caja libre de Zegona
-	2. Estará sujeto a la aprobación de los accionistas en la Junta General de Accionistas (_AGM_)
+	1. El dividendo se financiará con el flujo de caja libre de Zegona.
+	2. Estará sujeto a la aprobación de los accionistas en la Junta General de Accionistas (*AGM*).
 	3. Se abonará como dividendo final del ejercicio.
-- **200 millones de euros** destinados a un nuevo **programa de recompra de acciones (*share buyback*)**, que se inicia con el anuncio y se financiará mediante el flujo de caja libre de Zegona.
+- **200 millones de euros** destinados a un nuevo **programa de recompra de acciones (*share buyback*)**:
+	1. El programa de recompras se inicia con el anuncio (24 de septiembre de 2026)
+	2. Se financiará mediante el flujo de caja libre de Zegona.
+	3. El programa contempla la recompra de un máximo de **33.894.569 acciones ordinarias**, que serán **canceladas para reducir el capital social** de la compañía.
+	4. Las compras se realizarán en la Bolsa de Londres a través de Canaccord Genuity Limited, que actuará de forma independiente y sin intervención de Zegona en las decisiones individuales de compra.
+	5. El programa finalizará cuando se alcance el importe máximo de 200 millones de euros o el límite de acciones establecido, o cuando expire la autorización de recompra concedida en la AGM de 2026. No obstante, si los accionistas renuevan dicha autorización en la AGM de 2027, el programa podrá continuar hasta que expire la autorización renovada en la AGM de 2028.
 
 #### Valoración actualizada
 
