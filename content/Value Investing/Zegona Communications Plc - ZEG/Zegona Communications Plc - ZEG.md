@@ -1598,9 +1598,10 @@ El nuevo marco establece las siguientes prioridades:
 En aplicación de este nuevo marco, Zegona anunció un retorno inicial de **400 millones de euros**, distribuido entre los siguientes conceptos:
 
 - **200 millones de euros** destinados al pago de un **dividendo ordinario (*ordinary dividend*)** correspondiente al ejercicio fiscal terminado el 31 de marzo de 2027 (FY27).
+	1. Se financiará con el flujo de caja libre de Zegona
+	2. Estará sujeto a la aprobación de los accionistas en la Junta General de Accionistas (_AGM_)
+	3. Se abonará como dividendo final del ejercicio.
 - **200 millones de euros** destinados a un nuevo **programa de recompra de acciones (*share buyback*)**, que se inicia con el anuncio y se financiará mediante el flujo de caja libre de Zegona.
-
-A continuación, se analizan en detalle los dos componentes de este retorno de capital.
 
 #### Valoración actualizada
 
