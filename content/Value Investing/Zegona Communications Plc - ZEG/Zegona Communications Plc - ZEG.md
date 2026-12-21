@@ -1750,7 +1750,7 @@ En aplicación de este nuevo marco, Zegona anunció un retorno inicial de **400 
 Zegona presentó los resultados de H1 27 el día [17 de noviembre de 2026](https://data.fca.org.uk/artefacts/NSM/RNS/6d60db0f-6aac-44a2-b53d-9ae8fb995079.html).
 
 En la nota de prensa se indican enlaces a 2 documentos:
-- [Informe de mitad de año - Interim Financial Report for the period ending 30 September 2026](https://zegona.com/wp-content/uploads/2026/11/Zegona-Interim-Report-HY27_Final-1.pdf): Es el informe de mitad de año fiscal 2027, que concluyó el 30 de septiembre de 2026. El informe incluye los resultados de los últimos 6 meses de *Zegona Communications Plc* y de Vodafone España.
+- [Informe de mitad de año - Interim Financial Report for the period ending 30 September 2026](https://data.fca.org.uk/artefacts/NSM/DirectUpload/NI-000154758/NI-000154758.pdf): Es el informe de mitad de año fiscal 2027, que concluyó el 30 de septiembre de 2026. El informe incluye los resultados de los últimos 6 meses de *Zegona Communications Plc* y de Vodafone España.
 - [Presentación de Resultados H1 27 de Vodafone España](https://zegona.com/wp-content/uploads/2026/11/IR_Q2_27_results_presentation-FINAL-1.pdf): Se indica que es una presentación para inversores profesionales.
 
 HASTA AQUÍ ESTÁ ACTUALIZADO
