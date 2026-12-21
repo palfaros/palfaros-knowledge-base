@@ -1049,7 +1049,7 @@ En la nota de prensa se indican enlaces a 2 documentos:
 - [Informe de mitad de año - Interim Financial Report for the period ending 30 September 2025 Annual Report](https://data.fca.org.uk/artefacts/NSM/DirectUpload/NI-000134340/NI-000134340.pdf): Es el informe de mitad de año fiscal 2026, que concluyó el 30 de septiembre de 2025. El informe incluye los resultados de los últimos 6 meses de *Zegona Communications Plc* y de Vodafone España.
 - [Presentación de Resultados H1 26 de Vodafone España](https://www.zegona.com/~/media/files/z/zegona/disclaimer-pdf/vodafone-spain-half-year-2025-presentation.pdf): Se indica que es una presentación para inversores profesionales.
 
-En la presentación de resultados de Vodafone España se realizan comparativas entre H1 26 (1 de abril de 2025 a 30 de septiembre de 2025) y H1 25 (1 de abril de 2024 a 30 de septiembre de 20254, así como entre Q2 26 (1 de julio de 2025 a 30 de septiembre de 2025) y Q2 25 (1 de julio de 2024 a 30 de septiembre de 2024). Como recordatorio, la adquisición de Vodafone España por parte de Zegona se completó el 31 de mayo de 2024, por lo que en Q2 25 Vodafone España ya estaba completamente bajo el control de Zegona.
+En la presentación de resultados de Vodafone España se realizan comparativas entre H1 26 (1 de abril de 2025 a 30 de septiembre de 2025) y H1 25 (1 de abril de 2024 a 30 de septiembre de 2024, así como entre Q2 26 (1 de julio de 2025 a 30 de septiembre de 2025) y Q2 25 (1 de julio de 2024 a 30 de septiembre de 2024). Como recordatorio, la adquisición de Vodafone España por parte de Zegona se completó el 31 de mayo de 2024, por lo que en Q2 25 Vodafone España ya estaba completamente bajo el control de Zegona.
 
 El número de clientes, tanto líneas de banda ancha fija como líneas móviles, ha crecido también en Q2 26. La base de clientes se sigue recuperando con fuerza. Las ventas de ventas de *triple play* y *quadruple play* han aumentado un 14% en Q2 26 a Q2 25, cuando Vodafone España ya estaba bajo el control de Zegona.
 
@@ -1761,7 +1761,7 @@ En la nota de prensa se indican enlaces a 2 documentos:
 HASTA AQUÍ ESTÁ ACTUALIZADO
 A PARTIR DE AQUÍ, SOLO LAS IMAGENES ACTUALIZADAS
 
-En la presentación de resultados de Vodafone España se realizan comparativas entre H1 26 (1 de abril de 2025 a 30 de septiembre de 2025) y H1 25 (1 de abril de 2024 a 30 de septiembre de 20254, así como entre Q2 26 (1 de julio de 2025 a 30 de septiembre de 2025) y Q2 25 (1 de julio de 2024 a 30 de septiembre de 2024). Como recordatorio, la adquisición de Vodafone España por parte de Zegona se completó el 31 de mayo de 2024, por lo que en Q2 25 Vodafone España ya estaba completamente bajo el control de Zegona.
+En la presentación de resultados de Vodafone España se realizan comparativas entre H1 27 (1 de abril de 2026 a 30 de septiembre de 2026) y H1 26 (1 de abril de 2025 a 30 de septiembre de 2025, así como entre Q2 27 (1 de julio de 2026 a 30 de septiembre de 2026) y Q2 26 (1 de julio de 2025 a 30 de septiembre de 2025).
 
 El número de clientes, tanto líneas de banda ancha fija como líneas móviles, ha crecido también en Q2 26. La base de clientes se sigue recuperando con fuerza. Las ventas de ventas de *triple play* y *quadruple play* han aumentado un 14% en Q2 26 a Q2 25, cuando Vodafone España ya estaba bajo el control de Zegona.
 
