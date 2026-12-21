@@ -1758,14 +1758,19 @@ En la nota de prensa se indican enlaces a 2 documentos:
 - [Informe de mitad de año - Interim Financial Report for the period ending 30 September 2026](https://data.fca.org.uk/artefacts/NSM/DirectUpload/NI-000154758/NI-000154758.pdf): Es el informe de mitad de año fiscal 2027, que concluyó el 30 de septiembre de 2026. El informe incluye los resultados de los últimos 6 meses de *Zegona Communications Plc* y de Vodafone España.
 - [Presentación de Resultados H1 27 de Vodafone España](https://zegona.com/wp-content/uploads/2026/11/IR_Q2_27_results_presentation-FINAL-1.pdf): Se indica que es una presentación para inversores profesionales.
 
-HASTA AQUÍ ESTÁ ACTUALIZADO
-A PARTIR DE AQUÍ, SOLO LAS IMAGENES ACTUALIZADAS
-
 En la presentación de resultados de Vodafone España se realizan comparativas entre H1 27 (1 de abril de 2026 a 30 de septiembre de 2026) y H1 26 (1 de abril de 2025 a 30 de septiembre de 2025, así como entre Q2 27 (1 de julio de 2026 a 30 de septiembre de 2026) y Q2 26 (1 de julio de 2025 a 30 de septiembre de 2025).
 
-El número de clientes, tanto líneas de banda ancha fija como líneas móviles, ha crecido también en Q2 26. La base de clientes se sigue recuperando con fuerza. Las ventas de ventas de *triple play* y *quadruple play* han aumentado un 14% en Q2 26 a Q2 25, cuando Vodafone España ya estaba bajo el control de Zegona.
+La evolución de la base de clientes continúa siendo positiva. En Q2 27 se incorporaron 9.000 líneas de banda ancha fija y 45.000 líneas móviles de contrato. En el conjunto de H1 27, el crecimiento fue de 10.000 líneas de banda ancha y 82.000 líneas móviles de contrato.
+
+Desde la adquisición de Vodafone España, la compañía ha aumentado en 67.000 las líneas de banda ancha y en 236.000 las líneas móviles de contrato. Además, durante el trimestre se registró un récord histórico de altas netas de clientes de prepago, con 253.000 nuevas líneas.
+
+La compañía atribuye esta evolución a distintas iniciativas comerciales: las campañas de vuelta al colegio, un mayor volumen de clientes que financian su móvil con la operadora (lo que refuerza su retención), la incorporación de aplicaciones de *streaming* a los paquetes de televisión y la oferta de contenidos deportivos de DAZN a través de Lowi.
+
+En definitiva, la recuperación de la base de clientes continúa, con especial relevancia del crecimiento de las líneas móviles de contrato.
 
 ![[ZEG_H1_27_Results_Customer_Growth.png]]
+
+HASTA AQUÍ ESTÁ ACTUALIZADO
 
 Las iniciativas de reducción de costes siguen funcionando, aumentando el EBITDA y el [[EBITDAaL]], tanto en cantidad absoluta como relativa, es decir, expandiendo márgenes. El margen [[EBITDAaL]] se se situó en el 35% en Q1 26 y en el 39% en Q2 26. Cabe recordar que la *FibreCo* con Telefónica, *Fiberpass*, comenzó a operar el 1 de marzo de 2025. Se desconoce cuántas líneas se han transferido desde entonces y por las que Vodafone España tendrá que pagar un alquiler a la *FibreCo*, pero es evidente que, de momento, no está impactando en el [[EBITDAaL]]. Si extrapolamos los resultados de H1 26 a FY 26, se obtiene un [[EBITDAaL]] de 1.328 millones de euros, un 6.3% superior al conseguido en FY 25, cuando las *FibreCo* ni siquiera estaban operando.
 
