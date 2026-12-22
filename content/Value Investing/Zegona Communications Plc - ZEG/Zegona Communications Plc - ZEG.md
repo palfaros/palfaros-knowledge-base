@@ -1506,35 +1506,35 @@ Hasta ahora, el valor de las participaciones que Zegona mantenía en FiberPass (
 
 #####  EV/EBITDAaL
 
-|                                          |       |       |       |       |
-| ---------------------------------------- | ----- | ----- | ----- | ----- |
-| **Negocio principal (core business)**    |       |       |       |       |
-| **EV/EBITDAaL**                          | 4     | 5     | 6     | 7     |
-| **EBITDAaL 26**                          | 1341  | 1341  | 1341  | 1341  |
-| **EV**                                   | 5364  | 6705  | 8046  | 9387  |
-| **Covenant financiero (3,1xEBITDAaL)**   | 4157  | 4157  | 4157  | 4157  |
-| Deuda                                    | 3733  | 3733  | 3733  | 3733  |
-| Caja (-)                                 | 519   | 519   | 519   | 519   |
-| **Deuda neta**                           | 3214  | 3214  | 3214  | 3214  |
-| **Equity core business**                 | 2150  | 3491  | 4832  | 6173  |
-| **FibreCo Telefónica**                   |       |       |       |       |
-| EV                                       | 1250  | 1250  | 1250  | 1250  |
-| Deuda (leverage recap)                   | 0     | 0     | 0     | 0     |
-| Equity                                   | 1250  | 1250  | 1250  | 1250  |
-| Participación Vodafone España            | 5%    | 5%    | 5%    | 5%    |
-| **Equity participación Vodafone España** | 63    | 63    | 63    | 63    |
-| **FibreCo MásOrange**                    |       |       |       |       |
-| Equity                                   | 3640  | 3640  | 3640  | 3640  |
-| Participación Vodafone España            | 18%   | 18%   | 18%   | 18%   |
-| **Equity participación Vodafone España** | 637   | 637   | 637   | 637   |
-| **Equity Total (SOTP)**                  | 2850  | 4191  | 5532  | 6873  |
-| **Número de acciones**                   | 226   | 226   | 226   | 226   |
-| Precio por acción (EUR)                  | 12,62 | 18,57 | 24,51 | 30,45 |
-| **EUR/GBP**                              | 1,17  | 1,17  | 1,17  | 1,17  |
-| Precio por acción (GBP)                  | 10,79 | 15,87 | 20,95 | 26,02 |
-| **Precio por acción (GBX)**              | 1079  | 1587  | 2095  | 2602  |
-| **Precio actual**                        | 595   | 595   | 595   | 595   |
-| **Rentabilidad**                         | 81%   | 167%  | 252%  | 337%  |
+|                                          |          |          |          |          |
+| ---------------------------------------- | -------- | -------- | -------- | -------- |
+| **Negocio principal (core business)**    |          |          |          |          |
+| **EV/EBITDAaL**                          | **4**    | **5**    | **6**    | **7**    |
+| **EBITDAaL 26**                          | **1341** | **1341** | **1341** | **1341** |
+| **EV**                                   | **5364** | **6705** | **8046** | **9387** |
+| **Covenant financiero (3,1xEBITDAaL)**   | **4157** | **4157** | **4157** | **4157** |
+| Deuda                                    | 3733     | 3733     | 3733     | 3733     |
+| Caja (-)                                 | 519      | 519      | 519      | 519      |
+| **Deuda neta**                           | **3214** | **3214** | **3214** | **3214** |
+| **Equity core business**                 | **2150** | **3491** | **4832** | **6173** |
+| **FibreCo Telefónica**                   |          |          |          |          |
+| EV                                       | 1250     | 1250     | 1250     | 1250     |
+| Deuda (leverage recap)                   | 0        | 0        | 0        | 0        |
+| Equity                                   | 1250     | 1250     | 1250     | 1250     |
+| Participación Vodafone España            | 5%       | 5%       | 5%       | 5%       |
+| **Equity participación Vodafone España** | **63**   | **63**   | **63**   | **63**   |
+| **FibreCo MásOrange**                    |          |          |          |          |
+| Equity                                   | 1421     | 1421     | 1421     | 1421     |
+| Participación Vodafone España            | 17%      | 17%      | 17%      | 17%      |
+| **Equity participación Vodafone España** | **240**  | **240**  | **240**  | **240**  |
+| **Equity Total (SOTP)**                  | **2453** | **3794** | **5135** | **6476** |
+| **Número de acciones**                   | **226**  | **226**  | **226**  | **226**  |
+| Precio por acción (EUR)                  | 10,87    | 16,81    | 22,75    | 28,69    |
+| **EUR/GBP**                              | **1,17** | **1,17** | **1,17** | **1,17** |
+| Precio por acción (GBP)                  | 9,29     | 14,36    | 19,44    | 24,52    |
+| **Precio por acción (GBX)**              | **929**  | **1436** | **1944** | **2452** |
+| **Precio actual**                        | **595**  | **595**  | **595**  | **595**  |
+| **Rentabilidad**                         | **56%**  | **141%** | **227%** | **312%** |
 
 ##### EV/OpCF
 
