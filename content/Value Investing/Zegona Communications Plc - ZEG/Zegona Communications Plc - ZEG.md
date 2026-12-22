@@ -1724,8 +1724,6 @@ En aplicación de este nuevo marco, Zegona anunció un retorno inicial de **400 
 | **Precio actual**                            | **595**      | **595**      | **595**      | **595**      |
 | **Rentabilidad**                             | **57%**      | **147%**     | **236%**     | **326%**     |
 
-
-
 ##### EV/OpCF
 
 |                                          |          |          |          |           |           |
