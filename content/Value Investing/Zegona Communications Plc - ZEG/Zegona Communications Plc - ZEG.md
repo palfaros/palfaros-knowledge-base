@@ -1707,22 +1707,24 @@ En aplicación de este nuevo marco, Zegona anunció un retorno inicial de **400 
 | Participación Vodafone España            | 5%       | 5%       | 5%       | 5%       |
 | **Equity participación Vodafone España** | **63**   | **63**   | **63**   | **63**   |
 | **FibreCo MásOrange**                    |          |          |          |          |
-| Equity                                   | 3640     | 3640     | 3640     | 3640     |
-| Participación Vodafone España            | 18%      | 18%      | 18%      | 18%      |
-| Equity participación Vodafone España     | 637      | 637      | 637      | 637      |
-| **Equity Total (SOTP)**                  | **2600** | **3975** | **5350** | **6725** |
+| Equity                                   | 1421     | 1421     | 1421     | 1421     |
+| Participación Vodafone España            | 17%      | 17%      | 17%      | 17%      |
+| **Equity participación Vodafone España** | **240**  | **240**  | **240**  | **240**  |
+| **Equity Total (SOTP)**                  | **2203** | **3578** | **4953** | **6328** |
 | Número de acciones inicial               | 226      | 226      | 226      | 226      |
 | Cotización actual (GBP)                  | 18       | 18       | 18       | 18       |
 | Recompra de acciones (-)                 | 9        | 9        | 9        | 9        |
 | **Número de acciones final**             | **216**  | **216**  | **216**  | **216**  |
-| Precio por acción (EUR)                  | 12,01    | 18,37    | 24,72    | 31,08    |
+| Precio por acción (EUR)                  | 10,18    | 16,53    | 22,89    | 29,24    |
 | Dividendo (EUR)                          | 0,92     | 0,92     | 0,92     | 0,92     |
-| Precio por acción final (EUR)            | 12,94    | 19,29    | 25,65    | 32,00    |
+| Precio por acción final (EUR)            | 11,10    | 17,46    | 23,81    | 30,17    |
 | **EUR/GBP**                              | **1,19** | **1,19** | **1,19** | **1,19** |
-| Precio por acción final (GBP)            | 10,87    | 16,21    | 21,55    | 26,89    |
-| **Precio por acción final (GBX)**        | **1087** | **1621** | **2155** | **2689** |
-| **Precio actual**                        | **595**  | **595**  | **595**  | **595**  |
-| **Rentabilidad**                         | **83%**  | **172%** | **262%** | **352%** |
+| Precio por acción final (GBP)            | 9,33     | 14,67    | 20,01    | 25,35    |
+| **Precio por acción final (GBX)**            | **933**      | **1467**     | **2001**     | **2535**     |
+| **Precio actual**                            | **595**      | **595**      | **595**      | **595**      |
+| **Rentabilidad**                             | **57%**      | **147%**     | **236%**     | **326%**     |
+
+
 
 ##### EV/OpCF
 
