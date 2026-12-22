@@ -1789,9 +1789,13 @@ Hay que recordar que este *cash flow* operacional no equivale al *Free Cash Flow
 
 ![[ZEG_H1_27_Results_Cash_Flow.png]]
 
-HASTA AQUÍ ESTÁ ACTUALIZADO
+La deuda neta se ha reducido desde los 3.630 millones de euros de H1 26 hasta los 3.263 millones de H1 27, una disminución de aproximadamente el 10%. Al mismo tiempo, el apalancamiento, calculado como deuda neta dividida entre el [[EBITDAaL]] de los dos últimos trimestres anualizado, ha pasado de 2,7x a 2,4x.
 
-Son 2 trimestres consecutivos generando más de 200 millones de euros de *cash flow* operacional. Este crecimiento de *cash flow* operacional, al mismo tiempo que se continúa refinanciando la deuda reduciendo su coste (intereses), permitirá generar *levered FCF*, disponible para devolver a los accionistas. Daniel Tello (Azagala Capital) indica que la compañía se va a convertir en una [máquina de generar dividendo](https://x.com/dantelriv/status/1993289095737688267).
+La refinanciación ha permitido reducir el coste financiero anualizado desde aproximadamente 230 millones de euros en junio de 2026 hasta unos 170 millones después de la refinanciación. Como referencia, este coste era de 294 millones en julio de 2024. La nueva estructura financiera también extiende los vencimientos de buena parte de la deuda hasta 2032.
+
+No obstante, hay un detalle importante: la deuda neta de H1 27 está afectada por 108 millones de euros de costes extraordinarios relacionados con la refinanciación, incluidos los costes de amortización anticipada de bonos y comisiones bancarias. Por tanto, la reducción de deuda se ha producido a pesar de este desembolso extraordinario.
+
+En conjunto, la combinación de una mayor generación de caja, una reducción del coste de financiación y un menor apalancamiento debería favorecer el crecimiento del *Levered Free Cash Flow* y, por tanto, la capacidad de remunerar a los accionistas.
 
 ![[ZEG_H1_27_Declining_interest_costs.png]]
 
