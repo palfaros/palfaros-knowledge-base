@@ -1780,11 +1780,16 @@ Por tanto, aunque el [[EBITDAaL]] sigue creciendo en términos absolutos, su evo
 
 ![[ZEG_H1_27_Results_EBITDAaL.png]]
 
-HASTA AQUÍ ESTÁ ACTUALIZADO
+Al igual que en trimestres anteriores, uno de los aspectos más positivos de estos resultados es la evolución de la generación de caja después de inversiones, es decir, en el *cash flow* operacional. Este indicador aumentó un 9,2% en Q2 27, hasta los 230 millones de euros, frente a los 210 millones de Q2 26. En el conjunto de H1 27 alcanzó los 434 millones, un 5,6% más que los 411 millones de H1 26. También mejora el margen de caja sobre ingresos: pasa del 23% al 25% en Q2 27 y del 23% al 24% en H1 27. 
 
-Al igual que en Q1 26, el mayor crecimiento se ha producido en el *cash flow* operacional, aumentando un 20% en Q2 26 respecto a Q2 25 (como hemos recodado anteriormente, ya bajo pleno control de Zegona).
+Es especialmente relevante que esta mejora se consiga mientras el [[EBITDAaL]] crece a un ritmo más moderado, lo que refleja también la evolución favorable del Capex. En H1 27, el Capex fue de 240 millones de euros, frente a los 254 millones de H1 26.
+
+Hay que recordar que este *cash flow* operacional no equivale al *Free Cash Flow* disponible para el accionista. No obstante, su crecimiento constituye una señal positiva para la capacidad futura de generación de *Free Cash Flow*.
+
 
 ![[ZEG_H1_27_Results_Cash_Flow.png]]
+
+HASTA AQUÍ ESTÁ ACTUALIZADO
 
 Son 2 trimestres consecutivos generando más de 200 millones de euros de *cash flow* operacional. Este crecimiento de *cash flow* operacional, al mismo tiempo que se continúa refinanciando la deuda reduciendo su coste (intereses), permitirá generar *levered FCF*, disponible para devolver a los accionistas. Daniel Tello (Azagala Capital) indica que la compañía se va a convertir en una [máquina de generar dividendo](https://x.com/dantelriv/status/1993289095737688267).
 
@@ -1798,7 +1803,11 @@ La deuda neta se sigue situando en torno a los 3.600 millones de euros. El coste
 
 ![[ZEG_H1_27_Results_Debt_and_interest.png]]
 
-También se actualiza el estado de los procesos de monetización de las *FibreCo*. Se indica que *PremiumFiber* (*FibreCo* con MasOrange) ya cuenta con un socio, GIC, y que este proceso proporcionará 1.400 millones a Zegona, como ya se ha explicado en [[#Venta *FibreCo* con MasOrange]]. También se indica que *PremiumFiber* comenzará a operar en diciembre de 2025. Por otro lado, no se especifican más detalles sobre la venta de *Fiberpass* (*FibreCo* con Telefónica).
+Por último, Zegona presenta una comparación de su valoración frente a otras compañías del sector de telecomunicaciones. La conclusión que pretende transmitir es que sus acciones siguen cotizando con un descuento significativo respecto a sus comparables.
+
+En términos de EV/EBITDA, Zegona cotiza a 4,3x, frente a 5,9x del sector, 7,5x de Orange, 7,9x de Telefónica y 8,0x de Digi. Si se utiliza el múltiplo EV/EBITDAaL, la valoración de Zegona es de 5,2x, frente a 6,0x del sector, 7,7x de Orange, 7,9x de Telefónica y 8,6x de Digi. También se compara los múltiplos EV/(EBITDA - Capex) y EV/(EBITDAaL - Capex). En ambos casos, Zegona vuelve a presentar múltiplos inferiores a los de sus comparables.
+
+Zegona calcula cuál sería el precio implícito de sus acciones si cotizase a los múltiplos de las empresas comparables. En el caso del EV/EBITDAaL, por ejemplo, el precio implícito sería de 30 libras utilizando el múltiplo de Orange, 31 libras con el de Telefónica y 35 libras con el de Digi. Para el múltiplo del sector, el precio implícito sería de 21 libras.
 
 ![[ZEG_H1_27_Company_Undervalued.png]]
 
