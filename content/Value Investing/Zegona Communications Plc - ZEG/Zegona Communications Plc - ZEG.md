@@ -1496,6 +1496,12 @@ Hasta ahora, el valor de las participaciones que Zegona mantenía en FiberPass (
 
 **FiberPass:** A 31 de marzo de 2025, Vodafone Spain mantenía una participación del 37% en FiberPass, con un valor contable de €598,1m. El 5 de marzo de 2026 completó la venta de 32 puntos porcentuales por €396m (380m netos tras una aportación de capital de €16m), conservando únicamente el 5% de la sociedad. Como consecuencia de la operación y de la pérdida de influencia significativa y representación en el consejo, Zegona pasó a contabilizar la participación restante como activo financiero, en lugar de como asociada por puesta en equivalencia. **El Informe Anual de 2026 confirma que el valor contable de ese 5% a 31 de marzo de 2026 era de €62m**. Este valor contable coincide con la estimación realizada en [[#Venta *FibreCo* con Telefónica|Venta FibreCo con Telefónica]].
 
+![[ZEG_FY_26_Results_PremiumFiber_Carrying_Value_I.png]]
+
+![[ZEG_FY_26_Results_PremiumFiber_Carrying_Value_II.png]]
+
+**PremiumFiber:** El 4 de diciembre de 2025 se completó el acuerdo entre Vodafone Spain y MásOrange para crear PremiumFiber, una sociedad mayorista de fibra que combina activos de ambas compañías y cuya red alcanza aproximadamente 12,2 millones de hogares en España. Vodafone Spain aportó su red FTTH y concedió derechos de uso sobre determinadas infraestructuras, conservando una participación del **16,89%**. Por los derechos y activos aportados, recibió aproximadamente €1.400m en ingresos netos, procedentes de una distribución de €494m, la transferencia de derechos IRU por €476m y el acuerdo de servicios MSA por €415m. Tras analizar los derechos de los accionistas y su representación en el consejo, Zegona clasificó PremiumFiber como una asociada, contabilizando su participación mediante el método de puesta en equivalencia. **El Informe Anual de 2026 confirma que el valor contable de esa participación del 16,89% a 31 de marzo de 2026 era de €236m**. Esta cifra es coherente con los €240m que resultan de aplicar el 16,89% a los €1.421m de fondos propios publicados por PremiumFiber a 31 de diciembre de 2025. Este valor contable es prácticamente una tercera parte de la estimación realizada en [[#Venta *FibreCo* con MasOrange|Venta FibreCo con MásOrange]], por lo que no coincide en absoluto y se debe aplicar la correspondiente corrección en la valoración de la acción.
+
 #### Valoración actualizada
 
 #####  EV/EBITDAaL
