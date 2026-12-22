@@ -1795,11 +1795,17 @@ Son 2 trimestres consecutivos generando más de 200 millones de euros de *cash f
 
 ![[ZEG_H1_27_Declining_interest_costs.png]]
 
-Los ingresos (*revenues*) se mantienen estables también en Q2 26. No obstante, los márgenes continúan aumentando, por lo que los programas de reducción de costes siguen funcionando.
+Los ingresos (*revenues*) se mantienen estables también en Q2 27, alcanzando los 925 millones de euros en Q2 27, frente a los 895 millones de Q2 26, lo que representa un crecimiento del 3,4%. En H1 27, los ingresos ascendieron a 1.841 millones, un 2,9% más que en H1 26.
+
+También resulta interesante observar la evolución del Capex. En H1 27 se situó en 240 millones de euros, frente a los 254 millones de H1 26. Esto contribuye a explicar que el crecimiento del *cash flow* operativo sea superior al del [[EBITDAaL]].
+
+La evolución del negocio sigue siendo positiva en ingresos y generación de caja, aunque el crecimiento del [[EBITDAaL]] continúa siendo más moderado.
 
 ![[ZEG_H1_27_Results_Operational_and_Financial_Information.png]]
 
-La deuda neta se sigue situando en torno a los 3.600 millones de euros. El coste de la deuda también se mantiene respecto a Q1 26. La principal diferencia es la cancelación del *Term Loan A* gracias a un incremento del importe del *EUR Term Loan B* al mismo tiempo que se ha reducido su tipo de interés del 3,00% a 2,75%, como ya se indicó en [[#Refinanciación de deuda III]].
+La deuda bruta asciende a 3.733 millones de euros. La compañía dispone de 470 millones de euros de efectivo, por lo que la deuda neta se sitúa en 3.263 millones. A esta cifra hay que añadir 977 millones de euros correspondientes a arrendamientos (*leases*). 
+
+El coste financiero anualizado actual se estima en unos 170 millones de euros, en línea con la reducción anunciada tras la [[#Refinanciación de deuda V]].
 
 ![[ZEG_H1_27_Results_Debt_and_interest.png]]
 
