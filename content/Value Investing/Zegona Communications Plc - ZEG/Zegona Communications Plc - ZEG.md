@@ -1770,11 +1770,17 @@ En definitiva, la recuperación de la base de clientes continúa, con especial r
 
 ![[ZEG_H1_27_Results_Customer_Growth.png]]
 
-HASTA AQUÍ ESTÁ ACTUALIZADO
+Las iniciativas de reducción de costes continúan contribuyendo al crecimiento del EBITDA y del [[EBITDAaL]], aunque conviene distinguir la evolución de ambos indicadores.
 
-Las iniciativas de reducción de costes siguen funcionando, aumentando el EBITDA y el [[EBITDAaL]], tanto en cantidad absoluta como relativa, es decir, expandiendo márgenes. El margen [[EBITDAaL]] se se situó en el 35% en Q1 26 y en el 39% en Q2 26. Cabe recordar que la *FibreCo* con Telefónica, *Fiberpass*, comenzó a operar el 1 de marzo de 2025. Se desconoce cuántas líneas se han transferido desde entonces y por las que Vodafone España tendrá que pagar un alquiler a la *FibreCo*, pero es evidente que, de momento, no está impactando en el [[EBITDAaL]]. Si extrapolamos los resultados de H1 26 a FY 26, se obtiene un [[EBITDAaL]] de 1.328 millones de euros, un 6.3% superior al conseguido en FY 25, cuando las *FibreCo* ni siquiera estaban operando.
+En Q2 27, el EBITDA aumentó un 4,4%, hasta los 495 millones de euros, mientras que el [[EBITDAaL]] apenas creció un 0,6%, hasta los 351 millones. En el conjunto de H1 27, el EBITDA alcanzó los 960 millones de euros (+4,8%) y el [[EBITDAaL]] los 675 millones (+1,6%). Si extrapolamos los resultados de H1 27 a FY 27, se obtiene un [[EBITDAaL]] de 1.350 millones de euros, es decir, solamente un 0.67% superior al conseguido en FY 26.
+
+El margen [[EBITDAaL]] mejoró tanto en Q2 como en el conjunto del semestre: pasó del 53% al 54% en Q2 y del 51% al 52% en H1. Sin embargo, la evolución del margen [[EBITDAaL]] fue menos favorable: descendió del 39% al 38% en Q2 y se mantuvo en el 37% en H1.
+
+Por tanto, aunque el [[EBITDAaL]] sigue creciendo en términos absolutos, su evolución es más moderada que la del EBITDA y todavía no se aprecia una expansión interanual de su margen. **Será importante seguir observando si las iniciativas de eficiencia operativa permiten mejorar progresivamente esta métrica**.
 
 ![[ZEG_H1_27_Results_EBITDAaL.png]]
+
+HASTA AQUÍ ESTÁ ACTUALIZADO
 
 Al igual que en Q1 26, el mayor crecimiento se ha producido en el *cash flow* operacional, aumentando un 20% en Q2 26 respecto a Q2 25 (como hemos recodado anteriormente, ya bajo pleno control de Zegona).
 
