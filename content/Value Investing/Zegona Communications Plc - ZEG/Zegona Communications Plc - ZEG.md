@@ -1490,6 +1490,12 @@ La deuda neta se sitúa en 3.214 millones de euros a 31 de marzo de 2026, gracia
 
 ![[ZEG_FY_26_Results_Debt_and_interest.png]]
 
+Hasta ahora, el valor de las participaciones que Zegona mantenía en FiberPass (*FibreCo* con Telefónica) y PremiumFiber (*FibreCo* con MásOrange) se había basado principalmente en estimaciones propias, al no disponer de información suficientemente detallada sobre el valor que Zegona seguía conservando en ambas sociedades tras las operaciones realizadas. Sin embargo, el [Annual Report FY26](https://data.fca.org.uk/artefacts/NSM/DirectUpload/NI-000146813/NI-000146813.pdf) permite sustituir buena parte de esas estimaciones por los valores contables declarados por la compañía a 31 de marzo de 2026. En concreto, esta información se puede encontrar en la Nota 13 de sus *Consolidated Financial Statements*.
+
+![[ZEG_FY_26_Results_FiberPass_Carrying_Value.png]]
+
+**FiberPass:** A 31 de marzo de 2025, Vodafone Spain mantenía una participación del 37% en FiberPass, con un valor contable de €598,1m. El 5 de marzo de 2026 completó la venta de 32 puntos porcentuales por €396m (380m netos tras una aportación de capital de €16m), conservando únicamente el 5% de la sociedad. Como consecuencia de la operación y de la pérdida de influencia significativa y representación en el consejo, Zegona pasó a contabilizar la participación restante como activo financiero, en lugar de como asociada por puesta en equivalencia. **El Informe Anual de 2026 confirma que el valor contable de ese 5% a 31 de marzo de 2026 era de €62m**. Este valor contable coincide con la estimación realizada en [[#Venta *FibreCo* con Telefónica|Venta FibreCo con Telefónica]].
+
 #### Valoración actualizada
 
 #####  EV/EBITDAaL
