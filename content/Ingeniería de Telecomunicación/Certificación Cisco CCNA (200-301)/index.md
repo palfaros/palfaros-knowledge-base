@@ -61,12 +61,12 @@ Representa el máximo prestigio técnico en la industria y se divide en 3 grande
 
 El contenido se divide en **6 bloques principales** con los siguientes pesos en el examen:
 
-1. **[[01-Fundamentos-de-redes/index|Fundamentos de redes]] (20 %):** Equipos físicos (cableados y Wi-Fi), topologías de red, pila TCP/IP e IPv6.
-2. **[[02-Acceso-a-redes/index|Acceso a la red]] (20 %):** Funcionamiento de LAN, VLANs, agregación de enlaces (EtherChannel), configuración básica de switches y gestión centralizada de redes Wi-Fi.
-3. **[[03-Conectividad-IP/index|Conectividad IP]] (25 %):** Protocolos de enrutamiento dinámico y estático. Es el bloque con mayor peso en la prueba.
-4. **[[04-Servicios-IP/index|Servicios IP]] (10 %):** Protocolos esenciales de infraestructura que operan de forma transparente para el usuario (DHCP, DNS, NAT, NTP, etc.).
-5. **[[05-Fundamentos-de-seguridad-en-red/index|Fundamentos de seguridad]] (15 %):** Principios de seguridad aplicados a redes cableadas, inalámbricas y comunicaciones sobre Internet (IPsec, control de acceso).
-6. **[[06-Automatización-y-programación-de-redes/index|Automatización]] (10 %):** Automatización de tareas repetitivas mediante APIs, protocolos de programación y redes definidas por software (SDN).
+1. **[[content/Ingeniería de Telecomunicación/Certificación Cisco CCNA (200-301)/01-Fundamentos-de-redes/index|Fundamentos de redes]] (20 %):** Equipos físicos (cableados y Wi-Fi), topologías de red, pila TCP/IP e IPv6.
+2. **[[content/Ingeniería de Telecomunicación/Certificación Cisco CCNA (200-301)/02-Acceso-a-redes/index|Acceso a la red]] (20 %):** Funcionamiento de LAN, VLANs, agregación de enlaces (EtherChannel), configuración básica de switches y gestión centralizada de redes Wi-Fi.
+3. **[[content/Ingeniería de Telecomunicación/Certificación Cisco CCNA (200-301)/03-Conectividad-IP/index|Conectividad IP]] (25 %):** Protocolos de enrutamiento dinámico y estático. Es el bloque con mayor peso en la prueba.
+4. **[[content/Ingeniería de Telecomunicación/Certificación Cisco CCNA (200-301)/04-Servicios-IP/index|Servicios IP]] (10 %):** Protocolos esenciales de infraestructura que operan de forma transparente para el usuario (DHCP, DNS, NAT, NTP, etc.).
+5. **[[content/Ingeniería de Telecomunicación/Certificación Cisco CCNA (200-301)/05-Fundamentos-de-seguridad-en-red/index|Fundamentos de seguridad]] (15 %):** Principios de seguridad aplicados a redes cableadas, inalámbricas y comunicaciones sobre Internet (IPsec, control de acceso).
+6. **[[content/Ingeniería de Telecomunicación/Certificación Cisco CCNA (200-301)/06-Automatización-y-programación-de-redes/index|Automatización]] (10 %):** Automatización de tareas repetitivas mediante APIs, protocolos de programación y redes definidas por software (SDN).
 
 
 ### Estructura y logística del examen
