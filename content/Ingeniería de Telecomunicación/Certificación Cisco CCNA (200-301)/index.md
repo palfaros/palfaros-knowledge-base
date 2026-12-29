@@ -10,7 +10,7 @@ tags:
 
 * **Formación oficial vs. no oficial:**
   * **Oficial:** Diseñada, regulada y respaldada por una entidad pública o gubernamental (ej. estudios reglados o universitarios).
-  * **No oficial:** No depende de un organismo público; su prestigio recae en la entidad privada que la respalda (ej. cursos en plataformas como LinkedIn Learning o certificaciones de fabricante).
+  * **No oficial:** No depende de un organismo público; su prestigio recae en la entidad privada que la respalda (ej. cursos en plataformas como Udemy, Coursera, LinkedIn Learning o certificaciones de fabricante).
 * **¿Qué es una certificación técnica?** Es una acreditación de conocimientos sobre una tecnología o producto concreto, diseñada, supervisada y evaluada directamente por la empresa fabricante que lo desarrolla.
 * **Valor de Cisco en el sector:** Debido al peso de Cisco en el mercado global de infraestructuras de red, sus certificaciones son un estándar de referencia. Acreditan tanto **base teórica sólida** como **capacidad de aplicación práctica** en entornos reales de configuración y resolución de incidencias.
 
