@@ -16,11 +16,4 @@ Este bloque establece las bases teóricas y estructurales de las redes de comuni
 ---
 ## Contenidos del módulo
 
-* [[Componentes-de-red-(Routers-Switches-Firewalls)|Componentes de red (Routers, Switches, Firewalls)]]
-* [[Topologías-y-arquitecturas-de-red|Topologías y arquitecturas de red]]
-* [[Cableado-físico-e-interfaces-(Cobre-y-Fibra)|Cableado físico e interfaces (Cobre y Fibra)]]
-* [[Modelos-OSI-y-TCP-IP|Modelos OSI y TCP/IP]]
-* [[Direccionamiento-IPv4-y-Subnetting|Direccionamiento IPv4 y Subnetting]]
-* [[Direccionamiento-IPv6|Direccionamiento IPv6]]
-* [[Fundamentos-Wireless-(Wi-Fi)|Fundamentos Wireless (Wi-Fi)]]
-* [[Principios-de-virtualización-y-Cloud|Principios de virtualización y Cloud]]
+
