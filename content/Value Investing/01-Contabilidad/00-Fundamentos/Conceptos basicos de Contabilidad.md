@@ -12,6 +12,8 @@ La **contabilidad** es el lenguaje universal de las finanzas: el conjunto de pro
 
 * **Función principal:** Traducir la actividad operativa diaria en datos estructurados que reflejen la situación patrimonial y la historia económica de la empresa. Por ejemplo, la compra de material de oficina, el pago de un servicio o la inversión en nuevo equipamiento son registros que se anotan meticulosamente.
 * **Utilidad:** Permite entender dónde se crea valor, cómo se generan las ganancias y sirve de base objetiva para la toma de decisiones económicas.
+* **Doble dimensión (Cálculo y Relato):** El término proviene del latín *computare* (contar), que significa tanto **sacar cuentas** como **relatar un suceso en orden cronológico**.
+* **Implicación para el inversor:** Un estado financiero aislado es solo una foto fija; el verdadero análisis *value* exige leer la secuencia cronológica (5-10 años de cuentas) para comprobar si la historia de la empresa es consistente o errática.
 
 ## Funciones Clave (Para qué sirve)
 
