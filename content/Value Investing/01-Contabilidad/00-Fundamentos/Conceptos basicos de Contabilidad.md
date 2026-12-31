@@ -23,6 +23,9 @@ Más allá del registro histórico, la contabilidad permite gestionar la empresa
 * **Planificación y presupuestos:** Facilita anticiparse a problemas financieros midiendo las desviaciones respecto a los objetivos marcados.
 * **Gestión eficiente de recursos:** Asegura que cada euro se asigne de la forma más productiva posible, recortando gastos innecesarios y maximizando el retorno.
 
+## Método de Registro
+
+La contabilidad moderna abandona la **partida simple** (anotar solo entradas y salidas de caja) y se apoya en el [[Partida doble|sistema de partida doble]], donde cada operación registra simultáneamente su origen y su destino.
 
 ## Conexión con el Value Investing (Enfoque Buffett)
 
