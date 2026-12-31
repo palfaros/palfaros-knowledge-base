@@ -6,9 +6,6 @@ tags:
   - Hardware
   - Infraestructura
 ---
-
-# Componentes de red (Routers, Switches, Firewalls)
-
 Las redes de comunicaciones se dividen en dos grandes grupos de dispositivos: los **equipos finales** (que originan o consumen los datos) y los **equipos de infraestructura** (que transportan, encaminan y protegen el tráfico).
 
 
