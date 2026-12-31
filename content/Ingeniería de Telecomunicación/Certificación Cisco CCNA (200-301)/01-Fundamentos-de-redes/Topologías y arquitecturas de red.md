@@ -6,8 +6,6 @@ tags:
   - Topologías
   - Arquitecturas
 ---
-# Topologías y arquitecturas de red
-
 ## Concepto de red de ordenadores
 
 Una **red de ordenadores** es un sistema que permite la comunicación y el intercambio de datos a distancia entre distintos dispositivos. Aunque se conserva el término tradicional, hoy en día los nodos conectados abarcan cualquier dispositivo con hardware de interfaz y software de red adecuado: ordenadores, teléfonos móviles, tabletas, impresoras, sensores, sistemas de alarma o equipos IoT.
